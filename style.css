@@ -1,0 +1,129 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+}
+
+.main-header {
+    background-color: #000066;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    border-bottom: 5px solid red;
+}
+
+.main-header h1 {
+    margin: 0;
+    font-size: 2.5em;
+    font-weight: bold;
+}
+
+.main-header p {
+    margin: 0;
+    font-size: 1.2em;
+    font-style: italic;
+}
+
+.main-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.menu {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.menu h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.menu-items {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.menu-card {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fafafa;
+    box-shadow: 1px 2px 5px rgba(0,0,0,0.05);
+}
+
+.menu-card img {
+    width: 100%;
+    max-height: 100px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.menu-card h4 {
+    margin: 10px 0 5px;
+    color: navy;
+    font-weight: bold;
+}
+
+.menu-card p {
+    margin: 0;
+    color: red;
+    font-weight: bold;
+}
+
+.menu-card button {
+    margin-top: 10px;
+    padding: 5px 10px;
+    background-color: darkblue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.order-section {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.order-section h2 {
+    margin-bottom: 10px;
+}
+
+.order-section hr {
+    margin: 10px 0;
+    border: 0;
+    border-top: 2px solid navy;
+}
+
+.order-section #cartItems {
+    margin: 15px 0;
+}
+
+.order-section h4, .order-section h5 {
+    margin: 10px 0;
+}
+
+.order-section button {
+    width: 100%;
+    padding: 12px;
+    font-size: 1em;
+    background-color: crimson;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.order-section input[type="radio"] {
+    margin-right: 10px;
+}
